@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Kumpul",
+    "slug": "kumpul",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Kumpul memerlukan akses foto untuk mengganti foto profil."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
